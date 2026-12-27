@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "979808745300",
+    "restype": "watchface",
+    "name": "World Beyond",
+    "description": "《星之卡比 跃然世界》风格表盘\n\nwith 柔光玻璃\n\n*本表盘为饭制（Fanmade），非任天堂 / HAL官方出品。本表盘使用了任天堂 / HAL的官方素材。",
+    "preview": [
+      "media/cover.png",
+      "media/market-preview.png",
+      "media/prev3.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "hrsthrt74",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "交流群",
+      "url": "https://qm.qq.com/q/JEoVlcRSOm",
+      "icon": "chat-circle"
+    }
+  ],
+  "downloads": {
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/【测试版】Kirby & World Beyond for Band11 v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/【测试版】Kirby & World Beyond for Band11 v1.0 by hrsthrt74.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {}
+}
